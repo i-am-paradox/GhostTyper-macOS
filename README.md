@@ -9,6 +9,8 @@
 [![Issues](https://img.shields.io/github/issues/i-am-paradox/GhostTyper-macOS?style=for-the-badge)](https://github.com/i-am-paradox/GhostTyper-macOS/issues)
 [![Discussions](https://img.shields.io/github/discussions/i-am-paradox/GhostTyper-macOS?style=for-the-badge)](https://github.com/i-am-paradox/GhostTyper-macOS/discussions)
 
+<a href="https://pickmacapps.store/apps/ghosttyper?ref=badge" target="_blank" rel="noopener"><img src="https://pickmacapps.store/badge/featured-on-pickmacapps.svg" alt="GhostTyper on PickMacApps" width="180"></a>
+
 *A lightweight native macOS menu-bar utility for live coding demos, screencasts, mechanical keyboard acoustics, and multitasking workflows.*
 
 </div>
