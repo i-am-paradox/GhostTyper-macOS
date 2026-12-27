@@ -2,7 +2,7 @@
 
 ## 1. Download & Install
 
-1. Download **`GhostTyper-v1.1.0-macOS.dmg`** from the [Latest Release](https://github.com/i-am-paradox/GhostTyper-macOS/releases/latest).
+1. Download **`GhostTyper-v1.1.1-macOS.dmg`** from the [Latest Release](https://github.com/i-am-paradox/GhostTyper-macOS/releases/latest).
 2. Double-click the `.dmg` file and drag **GhostTyper.app** into your **Applications** folder.
 3. Optional checksum verification in Terminal:
    ```bash

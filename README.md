@@ -4,8 +4,8 @@
 
 **Human-Plausible Ghost Keyboard · Studio Mechanical Switch Audio · Always-On-Top Window Pinning**
 
-[![Download Latest Release](https://img.shields.io/badge/Download-v1.1.0%20macOS-2ea44f?style=for-the-badge&logo=apple)](https://github.com/i-am-paradox/GhostTyper-macOS/releases/latest)
-[![Platform](https://img.shields.io/badge/macOS-13.0%2B%20(Apple%20Silicon%20%26%20Intel)-blue?style=for-the-badge)](#installation)
+[![Download Latest Release](https://img.shields.io/badge/Download-v1.1.1%20macOS-2ea44f?style=for-the-badge&logo=apple)](https://github.com/i-am-paradox/GhostTyper-macOS/releases/latest)
+[![Platform](https://img.shields.io/badge/macOS-13.0%2B%20(Apple%20Silicon)-blue?style=for-the-badge)](#download--installation)
 [![Issues](https://img.shields.io/github/issues/i-am-paradox/GhostTyper-macOS?style=for-the-badge)](https://github.com/i-am-paradox/GhostTyper-macOS/issues)
 [![Discussions](https://img.shields.io/github/discussions/i-am-paradox/GhostTyper-macOS?style=for-the-badge)](https://github.com/i-am-paradox/GhostTyper-macOS/discussions)
 
@@ -30,7 +30,7 @@ GhostTyper runs silently from your macOS menu bar (`LSUIElement`, no Dock clutte
 2. **Studio Mechanical Switch Audio (`Option + Cmd + S`)**
    - Play **48kHz studio-recorded mechanical keycap packs** (`Creamy Ink`, `Thocky`, `Clicky`, `Tactile`, `Natural`) globally across every app with split keyDown/keyUp physics and micro-pitch jitter (eliminating robotic repetition).
    - **Exclusive OBS Routing (BlackHole 2ch):** Send mechanical keyboard clicks *only* to your OBS/stream audio feed while keeping your own speakers/headphones silent.
-   - **VSync Floating Ghost Indicator:** A subtle, stream-invisible (`sharingType = .none`) bottom indicator glides smoothly while you type.
+   - **VSync Floating Ghost Indicator:** A subtle bottom indicator glides smoothly while you type (can be hidden before sharing sensitive screens).
 
 3. **Always-On-Top Window Pinning (`Option + Cmd + P`)**
    - Keep reference windows, notes, or GhostTyper panels pinned above full-size windows without losing place when clicking behind them, with 1-click handover back into the real window.
@@ -43,8 +43,8 @@ GhostTyper runs silently from your macOS menu bar (`LSUIElement`, no Dock clutte
 ## Download & Installation
 
 1. Grab the latest installer from [**Releases**](https://github.com/i-am-paradox/GhostTyper-macOS/releases/latest):
-   - **`GhostTyper-v1.1.0-macOS.dmg`** *(Recommended — drag `GhostTyper.app` into `Applications`)*
-   - **`GhostTyper-v1.1.0-macOS.zip`**
+   - **`GhostTyper-v1.1.1-macOS.dmg`** *(Recommended — drag `GhostTyper.app` into `Applications`)*
+   - **`GhostTyper-v1.1.1-macOS.zip`**
 2. Open **GhostTyper** from `/Applications`.
 3. Grant **Accessibility** permission when prompted:
    *System Settings → Privacy & Security → Accessibility → enable GhostTyper*.
@@ -78,6 +78,7 @@ GhostTyper runs silently from your macOS menu bar (`LSUIElement`, no Dock clutte
 - [**OBS & Streamer Audio Routing Guide**](docs/OBS-STREAMER-GUIDE.md) — BlackHole 2ch exclusive stream audio, Stealth HUD, and Target Window Lock.
 - [**Changelog**](CHANGELOG.md) — Version history and release notes.
 - [**Security & Privacy**](SECURITY.md) — Local-only execution guarantees and permission breakdown.
+- [**Third-Party Sound Pack Licenses**](THIRD-PARTY-LICENSES.txt) — CC BY 4.0 (Mechvibes) and MIT (kbsim) attribution.
 
 ---
 
